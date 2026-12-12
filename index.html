@@ -6,13 +6,13 @@
 <title>Érika Damasceno · Portfólio</title>
 <meta name="claude:search" content="Página de portfólio profissional em rolagem única, no estilo landing page. Apresenta uma profissional de produto e dados com SQL, seus cases, projetos próprios, forma de trabalhar e contato. Visual claro em branco, lavanda e pêssego com destaques em azul, números grandes e uma linha de estações mostrando o método.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=DM+Sans:opsz,wght@9..40,500..700&display=swap">
 <style>
 /* VOICE occasion: a personal site to show recruiters, calm and confident
    IDEA a Swiss railway timetable: the career as a line with stations, cases as departures with big numerals
    PICTURE the method drawn as a red line with five stations, from rule to people using it
    COLOUR near-white ground, periwinkle and peach bands, one clear blue for what matters; night #12131a
-   TYPE Archivo wide 800 for display, Archivo for text
+   TYPE DM Sans 600 for display, Archivo for text
    LAYOUT laptop: name across the top, line full width beneath; phone: name, line turned vertical, buttons */
 :root{color-scheme:light dark;--bg:light-dark(#fbfbfe,#12131a);--ink:light-dark(#1c1f2e,#eceef6);--soft:light-dark(#585d73,#a8adc2);--line:light-dark(#e1e4ef,#2a2d3b);--panel:light-dark(#eef2ff,#191b26);--peach:light-dark(#fff1e6,#221c19);--red:light-dark(#4361d8,#8ea2ff);--onred:light-dark(#1c1f2e,#eceef6);--dot:light-dark(#b9c6ff,#3a4685)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -21,7 +21,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Archivo',Arial,sans-serif;overflow-x:clip}
 .band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .in{max-width:1240px;margin:0 auto}
-h1,h2,h3{font-family:'Archivo',Arial,sans-serif;font-stretch:112%;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:'DM Sans',Arial,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
 h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:28px}
 h3{font-size:20px;letter-spacing:-.01em}
 p{margin:0;max-width:66ch}
@@ -35,7 +35,7 @@ p{margin:0;max-width:66ch}
 <style>
 .nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .nav .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:14px max(5vw,16px)}
-.brand{font-weight:800;font-stretch:112%;font-size:17px;color:var(--ink);text-decoration:none}
+.brand{font-family:'DM Sans',Arial,sans-serif;font-weight:600;font-size:17px;color:var(--ink);text-decoration:none}
 .links{display:flex;flex-wrap:wrap;gap:4px 20px}
 .links a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0}
 .links a:hover,.links a:focus-visible{color:var(--red)}
@@ -47,7 +47,7 @@ p{margin:0;max-width:66ch}
 
 <style>
 .hero{padding-top:clamp(40px,7vw,104px)}
-.hero h1{font-size:clamp(48px,8.4vw,112px);font-stretch:118%}
+.hero h1{font-size:clamp(48px,8vw,104px);letter-spacing:-.03em}
 .role{font-size:clamp(20px,2.2vw,28px);font-weight:600;margin-top:20px;max-width:30ch;text-wrap:balance}
 .role b{color:var(--red);font-weight:700}
 .where{margin-top:12px;font-size:15px;color:var(--soft)}
@@ -88,7 +88,7 @@ p{margin:0;max-width:66ch}
 .about .lede{margin-top:20px}
 .figs{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:28px;border-top:1px solid var(--line)}
 .fig-row{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
-.fig-row .n{font-size:clamp(36px,4vw,52px);font-weight:800;font-stretch:118%;color:var(--red);line-height:1;white-space:nowrap}
+.fig-row .n{font-family:'DM Sans',Arial,sans-serif;font-size:clamp(36px,4vw,52px);font-weight:600;color:var(--red);line-height:1;white-space:nowrap}
 .fig-row p{color:var(--soft)}
 @media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -152,7 +152,7 @@ p{margin:0;max-width:66ch}
 <style>
 .case{display:grid;grid-template-columns:minmax(5em,9em) minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,3vw,48px);padding:36px 0;border-bottom:1px solid var(--line)}
 .case:first-of-type{border-top:1px solid var(--line)}
-.case .num{font-size:clamp(56px,7vw,96px);font-weight:800;font-stretch:118%;line-height:.9;color:var(--red)}
+.case .num{font-family:'DM Sans',Arial,sans-serif;font-size:clamp(56px,7vw,96px);font-weight:600;line-height:.9;color:var(--red)}
 .case h3{font-size:clamp(22px,2.2vw,28px)}
 .case .tag{margin-top:12px;font-size:14px;color:var(--soft)}
 .steps{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
@@ -212,7 +212,7 @@ p{margin:0;max-width:66ch}
 
 <style>
 .contact{background:var(--panel);color:var(--ink)}
-.contact h2{font-size:clamp(40px,6vw,80px);font-stretch:118%}
+.contact h2{font-size:clamp(40px,6vw,80px)}
 .contact .rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:24px;border-top:2px solid var(--ink);padding-top:24px}
 .contact .l{font-size:14px;font-weight:600;color:var(--soft)}
 .contact .v{font-size:clamp(18px,1.8vw,22px);font-weight:700;overflow-wrap:anywhere}
