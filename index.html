@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Érika Damasceno · Portfólio</title>
+<meta name="claude:search" content="Página de portfólio profissional em rolagem única, no estilo landing page. Apresenta uma profissional de produto e dados com SQL, seus cases, projetos próprios, forma de trabalhar e contato. Visual claro em branco, lavanda e pêssego com destaques em azul, números grandes e uma linha de estações mostrando o método.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+/* VOICE occasion: a personal site to show recruiters, calm and confident
+   IDEA a Swiss railway timetable: the career as a line with stations, cases as departures with big numerals
+   PICTURE the method drawn as a red line with five stations, from rule to people using it
+   COLOUR near-white ground, periwinkle and peach bands, one clear blue for what matters; night #12131a
+   TYPE Archivo wide 800 for display, Archivo for text
+   LAYOUT laptop: name across the top, line full width beneath; phone: name, line turned vertical, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbfe,#12131a);--ink:light-dark(#1c1f2e,#eceef6);--soft:light-dark(#585d73,#a8adc2);--line:light-dark(#e1e4ef,#2a2d3b);--panel:light-dark(#eef2ff,#191b26);--peach:light-dark(#fff1e6,#221c19);--red:light-dark(#4361d8,#8ea2ff);--onred:light-dark(#1c1f2e,#eceef6);--dot:light-dark(#b9c6ff,#3a4685)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Archivo',Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;font-stretch:112%;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:28px}
+h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0;max-width:66ch}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--soft)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr);border-top:4px solid var(--red);padding-top:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:14px max(5vw,16px)}
+.brand{font-weight:800;font-stretch:112%;font-size:17px;color:var(--ink);text-decoration:none}
+.links{display:flex;flex-wrap:wrap;gap:4px 20px}
+.links a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0}
+.links a:hover,.links a:focus-visible{color:var(--red)}
+</style>
+<nav class="nav" aria-label="Seções"><div class="in">
+<a class="brand" href="#inicio">Érika Damasceno</a>
+<div class="links"><a href="#sobre">Sobre</a><a href="#trajetoria">Trajetória</a><a href="#cases">Cases</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></div>
+</div></nav>
+
+<style>
+.hero{padding-top:clamp(40px,7vw,104px)}
+.hero h1{font-size:clamp(48px,8.4vw,112px);font-stretch:118%}
+.role{font-size:clamp(20px,2.2vw,28px);font-weight:600;margin-top:20px;max-width:30ch;text-wrap:balance}
+.role b{color:var(--red);font-weight:700}
+.where{margin-top:12px;font-size:15px;color:var(--soft)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;font:600 16px 'Archivo',Arial,sans-serif;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--red);border-color:var(--red);color:var(--bg)}
+.btn:hover,.btn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.route{position:relative;margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.route::before{content:"";position:absolute;left:0;right:0;top:15px;height:6px;border-radius:3px;background:var(--dot);transform-origin:left;animation:draw 1.1s ease-out both}
+.stop{position:relative;padding-top:52px}
+.stop::before{content:"";position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--bg);border:6px solid var(--red)}
+.stop:last-child::before{background:var(--red)}
+.stop::before{background:var(--bg)}
+.stop .t{font-size:13px;font-weight:600;color:var(--soft)}
+.stop h3{margin:4px 0 8px}
+.stop p{font-size:15px;color:var(--soft)}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(max-width:760px){.route{grid-template-columns:minmax(0,1fr);gap:24px;padding-left:56px}.route::before{left:15px;right:auto;top:0;bottom:0;width:6px;height:auto;transform-origin:top;animation-name:drawv}.stop{padding-top:0}.stop::before{left:-56px}}
+@keyframes drawv{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+</style>
+<header class="band hero" id="inicio"><div class="in">
+<h1>Érika Damasceno</h1>
+<p class="role">Conecto <b>negócio, dados e tecnologia</b>. Product Owner e Analista de Negócios, em formação como Analista de Dados.</p>
+<p class="where">Sinop, MT · aberta a remoto</p>
+<div class="ctas"><a class="btn main" href="#cases">Ver cases</a><a class="btn" href="https://www.linkedin.com/in/%C3%A9rika-damasceno-a717b1144/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/erikacdamasceno" target="_blank" rel="noopener">GitHub</a></div>
+<div class="route" aria-label="Como eu trabalho, em cinco etapas">
+<div class="stop"><p class="t">Partida</p><h3>Entender a regra</h3><p>Regra de negócio, restrições e o que o usuário precisa.</p></div>
+<div class="stop"><p class="t">Estação 2</p><h3>Modelar</h3><p>Fluxo do processo e dados envolvidos, antes da tela.</p></div>
+<div class="stop"><p class="t">Estação 3</p><h3>Especificar</h3><p>Requisito, tela e critérios de aceite claros para o time.</p></div>
+<div class="stop"><p class="t">Estação 4</p><h3>Validar com dados</h3><p>Teste em homologação e conferência no banco.</p></div>
+<div class="stop"><p class="t">Chegada</p><h3>Ver em uso</h3><p>Acompanho até o usuário usar no dia a dia.</p></div>
+</div>
+</div></header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.about .big{font-size:clamp(22px,2.4vw,30px);font-weight:600;line-height:1.3;text-wrap:balance}
+.about .lede{margin-top:20px}
+.figs{display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--line)}
+.fig-row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:20px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.fig-row .n{font-size:clamp(36px,4vw,52px);font-weight:800;font-stretch:118%;color:var(--red);line-height:1;white-space:nowrap}
+.fig-row p{color:var(--soft)}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="sobre"><div class="in">
+<div class="sec-head"><h2>Sobre mim</h2></div>
+<div class="about">
+<div>
+<p class="big">Entendo a regra, modelo o dado e escrevo a consulta que prova que está certo.</p>
+<p class="lede">Bacharel em Sistemas de Informação e em formação como Analista de Dados. Passei por suporte e análise de negócios até chegar a Product Owner de um CRM B2B. Junto visão de produto com mão na massa: SQL, modelagem de dados e testes do que eu mesma especifico.</p>
+</div>
+<div class="figs">
+<div class="fig-row"><span class="n">5+</span><p>anos em sistemas, de suporte a Product Owner</p></div>
+<div class="fig-row"><span class="n">+10</span><p>empresas clientes usando o CRM que lidero</p></div>
+<div class="fig-row"><span class="n">+200</span><p>usuários treinados, presencial e remoto</p></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.tl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,4vw,56px) clamp(24px,4vw,64px)}
+.job{position:relative;padding-left:32px;border-left:4px solid var(--dot)}
+.job::before{content:"";position:absolute;left:-12px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--red)}
+.job .co{font-size:14px;font-weight:700;color:var(--red)}
+.job h3{font-size:24px;margin:6px 0 12px}
+.job ul{margin:0;padding-left:18px;color:var(--soft)}
+.job li b{color:var(--ink)}
+.job.edu::before{background:var(--dot)}
+.job li{margin-bottom:6px}
+@media(max-width:760px){.tl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="trajetoria"><div class="in">
+<div class="sec-head"><h2>Trajetória</h2></div>
+<div class="tl">
+<div class="job"><p class="co">JMJ Sistemas e Consultorias · jul 2023 – atual</p><h3>Product Owner</h3><ul><li>Lidero a evolução do JMJ CRM, usado por mais de 10 empresas clientes em todo o país.</li><li>Gestão do backlog e priorização com Scrum e Kanban.</li><li>Criação e validação de requisitos alinhados às regras de negócio e normas do setor.</li><li>Homologação (UAT), implantações presenciais e Go-Live em clientes de diferentes estados.</li><li>Treinamentos presenciais e remotos para mais de 200 usuários, reduzindo chamados de suporte.</li><li>Refatoração de queries e ajustes no banco que eliminaram gargalos de lentidão.</li><li>Mapeamento de dados e integrações entre sistemas via SQL e Web Services.</li></ul></div>
+<div class="job"><p class="co">JMJ Sistemas e Consultorias · fev 2022 – ago 2023</p><h3>Analista de Negócios</h3><ul><li>Levantamento de requisitos e especificações detalhadas para o desenvolvimento.</li><li>Modelagem e mapeamento de dados para direcionar melhorias.</li><li>Testes manuais e validação de funcionalidades.</li><li>Documentação de atualizações e materiais de treinamento para usuários.</li></ul></div>
+<div class="job"><p class="co">JMJ Sistemas e Consultorias · jun 2021 – fev 2022</p><h3>Analista de Suporte</h3><ul><li>Diagnóstico e solução de problemas no sistema.</li><li>Testes de sprint e validação de software.</li><li>Organização de chamados com Kanban.</li><li>Documentação de bugs e protótipos simples no Figma.</li></ul></div>
+<div class="job edu"><p class="co">Formação</p><h3>Educação e cursos</h3><ul><li><b>Analista de Dados</b>, DTC Treinamentos & Consultoria · 2025 – atual</li><li><b>Bacharelado em Sistemas de Informação</b>, UNEMAT · 2019 – 2024</li><li><b>Inglês intermediário</b>, KNN Idiomas · 2022 – 2024</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.skill{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.skill h3{margin-bottom:10px}
+.skill p{color:var(--soft);font-size:15.5px}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--panel)" id="competencias"><div class="in">
+<div class="sec-head"><h2>O que eu faço</h2></div>
+<div class="skills">
+<div class="skill"><h3>Produto e requisitos</h3><p>Requisitos, critérios de aceite, priorização de sprint e decisões de regra de negócio.</p></div>
+<div class="skill"><h3>Modelagem de processos</h3><p>Fluxos desenhados no Bizagi e traduzidos em configuração do sistema.</p></div>
+<div class="skill"><h3>SQL e banco de dados</h3><p>Oracle e SQL Server: consultas, joins, agregações e otimização de queries lentas.</p></div>
+<div class="skill"><h3>Indicadores e BI</h3><p>Defino o que medir e como calcular. Power BI com Power Query e DAX, Excel e ETL no Pentaho.</p></div>
+<div class="skill"><h3>Integração entre sistemas</h3><p>Web Services e APIs testadas no Postman e Swagger, versões e contingência.</p></div>
+<div class="skill"><h3>Testes e qualidade</h3><p>Testo em homologação o que especifico, antes de chegar ao cliente.</p></div>
+</div>
+</div></section>
+
+<style>
+.case{display:grid;grid-template-columns:minmax(5em,9em) minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,3vw,48px);padding:36px 0;border-bottom:1px solid var(--line)}
+.case:first-of-type{border-top:1px solid var(--line)}
+.case .num{font-size:clamp(56px,7vw,96px);font-weight:800;font-stretch:118%;line-height:.9;color:var(--red)}
+.case h3{font-size:clamp(22px,2.2vw,28px)}
+.case .tag{margin-top:12px;font-size:14px;color:var(--soft)}
+.steps{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.steps div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px}
+.steps b{font-size:14px;font-weight:700}
+.steps p{font-size:16px}
+@media(max-width:900px){.case{grid-template-columns:minmax(4em,6em) minmax(0,1fr)}.steps{grid-column:2}}
+@media(max-width:560px){.case{grid-template-columns:minmax(0,1fr)}.steps{grid-column:1}.steps div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band" id="cases"><div class="in">
+<div class="sec-head"><h2>Cases</h2></div>
+<div id="case-list"></div>
+</div></section>
+
+<style>
+.projs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.proj{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.proj .st{font-size:13px;font-weight:700;color:var(--red)}
+.proj p{color:var(--soft);font-size:15.5px}
+@media(max-width:900px){.projs{grid-template-columns:minmax(0,1fr)}}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:clamp(40px,5vw,72px)}
+.tools h3{margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-size:15px;font-weight:600;padding:10px 16px;border-radius:999px;border:1.5px solid var(--dot);background:var(--bg)}
+.chip.k{background:var(--panel);border-color:var(--panel)}
+@media(max-width:700px){.tools{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--peach)" id="projetos"><div class="in">
+<div class="sec-head"><h2>Projetos de dados e próprios</h2></div>
+<div class="projs">
+<div class="proj"><span class="st">Formação em dados</span><h3>Rota de picking de um e-commerce</h3><p>Análise de cerca de 4,56 milhões de registros de pedidos e 22 ruas de armazenagem para reduzir o caminho dos separadores. Encontrei siglas inconsistentes, SKUs sem rua válida e itens de pedido sem cadastro de produto, e entreguei o relatório de Data Understanding.</p></div>
+<div class="proj"><span class="st">Formação em dados</span><h3>Análise preditiva com regressão</h3><p>Modelo de regressão em Python para encontrar padrões na organização de produtos em prateleiras.</p></div>
+<div class="proj"><span class="st">Em produção</span><h3>Guia de SQL</h3><p>Material para juniores sobre como saber se uma query está certa, inclusive a gerada por IA.</p></div>
+<div class="proj"><span class="st">Em uso</span><h3>Painel de pendências</h3><p>App que projetei com quadro de tarefas, leitura da agenda e sugestão de horários livres.</p></div>
+</div>
+<div class="tools">
+<div><h3>Ferramentas</h3><div class="chips"><span class="chip k">Oracle SQL Developer</span><span class="chip k">SQL Server</span><span class="chip k">Power BI · Power Query · DAX</span><span class="chip k">Python</span><span class="chip k">Excel e Google Sheets</span><span class="chip k">Pentaho (PDI)</span><span class="chip k">Postman</span><span class="chip k">Swagger</span><span class="chip k">Bizagi</span><span class="chip k">Figma</span><span class="chip k">Metabase</span><span class="chip k">Jasper Reports</span><span class="chip k">IA no dia a dia</span></div></div>
+<div><h3>Temas</h3><div class="chips"><span class="chip">Requisitos e critérios de aceite</span><span class="chip">Modelagem de processos</span><span class="chip">Indicadores</span><span class="chip">ETL e qualidade de dados</span><span class="chip">UAT e Go-Live</span><span class="chip">Integrações</span><span class="chip">Testes em homologação</span><span class="chip">Scrum e Kanban</span><span class="chip">Compliance</span><span class="chip">Inglês intermediário</span></div></div>
+</div>
+</div></section>
+
+<style>
+.seek{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.seek div{border-radius:16px;background:var(--panel);padding:28px}
+.seek h3{margin-bottom:10px}
+.seek p{color:var(--soft);font-size:15.5px}
+@media(max-width:900px){.seek{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="procuro"><div class="in">
+<div class="sec-head"><h2>O que procuro</h2></div>
+<div class="seek">
+<div><h3>Dados e SQL</h3><p>Analista de dados ou BI, escrevendo consultas, modelando dados e definindo indicadores. Tenho interesse especial em operações, logística e produtos digitais.</p></div>
+<div><h3>Produto e tecnologia</h3><p>Product Owner, analista de negócios ou um papel híbrido, mais perto do desenvolvimento, com espaço para modelar, desenhar e acompanhar a entrega.</p></div>
+<div><h3>Como trabalho melhor</h3><p>Com foco em construir: tempo concentrado, problemas bem definidos e responsabilidade clara sobre o que entrego.</p></div>
+</div>
+</div></section>
+
+<style>
+.contact{background:var(--panel);color:var(--ink)}
+.contact h2{font-size:clamp(40px,6vw,80px);font-stretch:118%}
+.contact .rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:24px;border-top:2px solid var(--ink);padding-top:24px}
+.contact .l{font-size:14px;font-weight:600;color:var(--soft)}
+.contact .v{font-size:clamp(18px,1.8vw,22px);font-weight:700;overflow-wrap:anywhere}
+.contact .v a{color:var(--onred)}
+
+.foot{font-size:14px;color:var(--soft)}
+.foot .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<section class="band contact" id="contato"><div class="in">
+<h2>Vamos conversar?</h2>
+<div class="rows">
+<div><p class="l">LinkedIn</p><p class="v"><a href="https://www.linkedin.com/in/%C3%A9rika-damasceno-a717b1144/" target="_blank" rel="noopener">linkedin.com/in/érika-damasceno</a></p></div>
+<div><p class="l">GitHub</p><p class="v"><a href="https://github.com/erikacdamasceno" target="_blank" rel="noopener">github.com/erikacdamasceno</a></p></div>
+<div><p class="l">E-mail</p><p class="v">erikadamasceno@gmail.com</p></div>
+<div><p class="l">Onde estou</p><p class="v">Sinop, MT · aberta a remoto</p></div>
+</div>
+</div></section>
+<footer class="band foot" style="padding-block:28px"><div class="in"><span>Érika Damasceno · Produto e dados · Sinop, MT</span><a href="#inicio" style="color:var(--soft)">Voltar ao topo</a></div></footer>
+
+<script>
+{
+const cases=[
+{t:"Migração com data marcada",tag:"Integração · Requisitos · Testes",c:"Um sistema externo mudou de versão com data fixa de virada, e mais de 10 clientes precisavam estar prontos no mesmo dia.",f:"Validei os requisitos contra a documentação técnica nova, defini as regras de virada e de contingência e testei tudo em homologação.",r:"Virada controlada por parâmetro, pensada para evitar os erros da migração anterior, com regras confirmadas pelo dono da integração."},
+{t:"Integrações e APIs",tag:"Web Services · Postman · Swagger",c:"O sistema troca protocolos, anexos e status com plataformas externas, além de serviços de assinatura eletrônica e envio de SMS.",f:"Validei endpoints, requisições e respostas no Postman e no Swagger, investiguei erros de autenticação e divergências de dados e documentei cenários.",r:"Regras de integração documentadas, incluindo a mudança no fluxo de anexos entre versões: de download direto para consulta, download e associação."},
+{t:"Sistema mais rápido com SQL",tag:"SQL · Banco de dados · Performance",c:"Telas do sistema ficavam lentas por causa de consultas pesadas no banco.",f:"Refatorei as queries e ajustei a estrutura do banco onde estavam os gargalos.",r:"Gargalos eliminados e tempo de resposta menor para os usuários."},
+{t:"Do processo manual ao sistema",tag:"Processos · Bizagi · Configuração",c:"Um processo de solicitação e análise financeira acontecia fora do sistema, sem etapas nem documentos padronizados.",f:"Modelei o processo no Bizagi em 4 etapas e 17 passos, configurei os modelos de documento e montei a apresentação do fluxo.",r:"Um fluxo único dentro do sistema, do primeiro pedido ao formulário final, pronto para validação com o cliente."},
+{t:"Indicadores com SQL",tag:"SQL · Métricas · Requisitos",c:"Clientes acompanhavam prazos e resolução de demandas em planilhas e numa ferramenta de BI externa.",f:"Defini a classificação das demandas, escrevi as consultas SQL e o requisito de um dashboard dentro do próprio sistema.",r:"Taxas de cumprimento de prazo e de resolutividade calculadas, com a extração padronizada junto ao time de dados do cliente."},
+{t:"Norma virando processo",tag:"Compliance · Documentação",c:"Uma norma exigia registro de todo atendimento, mas parte deles acontecia fora do sistema.",f:"Mapeei categorias e checklists exigidos, escrevi o manual passo a passo e mostrei ao cliente o risco do atendimento sem registro.",r:"Processo documentado de ponta a ponta e o risco levado à decisão do cliente."}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+document.getElementById('case-list').innerHTML=cases.map((k,i)=>`<article class="case"><div class="num">${String(i+1).padStart(2,'0')}</div><div><h3>${esc(k.t)}</h3><p class="tag">${esc(k.tag)}</p></div><div class="steps"><div><b>Contexto</b><p>${esc(k.c)}</p></div><div><b>O que fiz</b><p>${esc(k.f)}</p></div><div><b>Resultado</b><p>${esc(k.r)}</p></div></div></article>`).join('');
+}
+</script>
+</body>
+</html>
